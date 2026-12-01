@@ -1,0 +1,128 @@
+{
+    "version": "0.0.0.1",
+    "lockfileVersion": 3,
+    "requires": true,
+    "packages": 
+    {
+        "fireball": 
+        {
+            "Nom": "Boule de feu",
+            "description": "boom",
+            "catégorieUP": "évocation",
+            "catégorieDown": "",
+            "tags":
+            [
+                "sort",
+                "évocation",
+                "Magie",
+                "svg",
+                "niveau3",
+                "Aoe"
+            ],
+            "info":
+            [
+                {
+                    "img" : "assets/image.png",
+                    "desc" : "descdetail"
+                }
+            ],
+            "desc": "Une traînée lumineuse jaillit de votre doigt pointé vers un point que vous choisissez à portée, puis s'embrase dans un rugissement grave en une explosion de flammes (8d6 dégâts de feu)."
+        },
+        "magic-missile": 
+        {
+            "Nom": "Projectile magique",
+            "description": "piou piou",
+            "catégorieUP": "évocation",
+            "catégorieDown": "",
+            "tags":
+            [
+                "sort",
+                "évocation",
+                "Magie",
+                "svg",
+                "niveau1",
+                "cible"
+            ],
+            "info":
+            [
+                {
+                    "img" : "cheminimg_missile.png",
+                    "desc" : "Trois fléchettes d'énergie brillante"
+                }
+            ],
+            "desc": "Vous créez trois fléchettes luminescentes de force magique. Chaque fléchette touche une créature de votre choix à portée et inflige 1d4 + 1 dégâts de force."
+        },
+        "shield": 
+        {
+            "Nom": "Bouclier",
+            "description": "blang",
+            "catégorieUP": "abjuration",
+            "catégorieDown": "",
+            "tags":
+            [
+                "sort",
+                "abjuration",
+                "Magie",
+                "svg",
+                "niveau1",
+                "défense"
+            ],
+            "info":
+            [
+                {
+                    "img" : "cheminimg_shield.png",
+                    "desc" : "Barrière invisible de force"
+                }
+            ],
+            "desc": "En réaction lorsque vous êtes touché par une attaque, une barrière invisible de force magique apparaît et vous protège, octroyant un bonus de +5 à la CA jusqu'au début de votre prochain tour."
+        },
+        "cure-wounds": 
+        {
+            "Nom": "Soin des blessures",
+            "description": "soin",
+            "catégorieUP": "évocation",
+            "catégorieDown": "",
+            "tags":
+            [
+                "sort",
+                "évocation",
+                "Magie",
+                "svg",
+                "niveau1",
+                "soin"
+            ],
+            "info":
+            [
+                {
+                    "img" : "cheminimg_heal.png",
+                    "desc" : "Énergie positive apaisante"
+                }
+            ],
+            "desc": "Une créature que vous touchez récupère un nombre de points de vie égal à 1d8 + votre modificateur de caractéristique d'incantation."
+        },
+        "lightning-bolt": 
+        {
+            "Nom": "Éclair",
+            "description": "bzzzzt",
+            "catégorieUP": "évocation",
+            "catégorieDown": "",
+            "tags":
+            [
+                "sort",
+                "évocation",
+                "Magie",
+                "svg",
+                "niveau3",
+                "Aoe"
+            ],
+            "info":
+            [
+                {
+                    "img" : "cheminimg_lightning.png",
+                    "desc" : "Ligne d'électricité de 30 mètres"
+                }
+            ],
+            "desc": "Un trait d'éclair formant une ligne de 30 mètres de long sur 1,50 mètre de large jaillit de vous dans la direction de votre choix, infligeant 8d6 dégâts de foudre."
+        }
+    }
+}
